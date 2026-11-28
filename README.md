@@ -2,7 +2,7 @@
 
 AI-powered resume to job-description matching and candidate suitability prediction. Built for the AI/ML Internship, Round 1 technical assignment.
 
-**Live demo:** add the Streamlit link here after deployment
+**Live demo:** https://lak-resume-matcher.streamlit.app/
 
 > **Read this first.** The model is trained on a **synthetic** dataset whose labels come from a documented rule plus deliberate label noise. Every metric below measures how well the model reproduces that rule on held-out synthetic data. The metrics are **not** evidence of real-world hiring accuracy, and the output must never be used as an automated hiring decision.
 
