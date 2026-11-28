@@ -1,0 +1,2322 @@
+pair_id,jd_id,jd_role,job_description,resume_text,label,label_noised
+54,9,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: git, node.js, javascript, react.
+Preferred skills: typescript, postgresql.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: aws, git, javascript, mongodb, postgresql, express, node.js, rest api, react
+Experience: 5 years of professional experience.
+Education: MCA",Suitable,False
+55,9,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: git, node.js, javascript, react.
+Preferred skills: typescript, postgresql.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: tensorflow, scikit-learn, sql, ml
+Experience: 6 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+56,9,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: git, node.js, javascript, react.
+Preferred skills: typescript, postgresql.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Sql, statistics, scikit-learn, machine learning, pandas
+Experience: Fresher with academic project experience.
+Education: MSc in Data Science",Unsuitable,False
+57,9,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: git, node.js, javascript, react.
+Preferred skills: typescript, postgresql.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Tf, mlflow, ml, scikit-learn, Python, fastapi
+Experience: 3 years of professional experience.",Unsuitable,False
+58,9,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: git, node.js, javascript, react.
+Preferred skills: typescript, postgresql.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: react, restful apis, javascript, docker
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+59,9,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: git, node.js, javascript, react.
+Preferred skills: typescript, postgresql.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: express, node.js, aws, sql, typescript, mongodb, React, javascript, Git, rest api
+Experience: 6 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+90,15,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, node.js, react.
+Preferred skills: postgresql, aws.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: react, sql, Restful Apis, Javascript, Node.Js, Git, postgres, Aws, typescript
+Experience: 5 years of professional experience.
+Education: BSc in Computer Science",Suitable,False
+91,15,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, node.js, react.
+Preferred skills: postgresql, aws.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Sql, tableau, python, powerbi, google analytics, Data Visualization, Excel
+Experience: 1 years of professional experience.
+Education: MSc in Data Science",Unsuitable,False
+92,15,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, node.js, react.
+Preferred skills: postgresql, aws.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Git, django, aws, postgres, Sql, Python, rest api
+Experience: 5 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+93,15,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, node.js, react.
+Preferred skills: postgresql, aws.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: postgres, sql, mongodb, aws, git, Rest Api
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+94,15,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, node.js, react.
+Preferred skills: postgresql, aws.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: javascript, sql, git, node.js, Restful Apis, Aws, react
+Experience: 8 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+95,15,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, node.js, react.
+Preferred skills: postgresql, aws.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: git, Typescript, Javascript, React, mongodb, node.js, rest api, sql
+Education: Diploma in Computer Engineering",Partially Suitable,False
+96,16,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, sql, selenium.
+Preferred skills: jenkins, docker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: git, Selenium, sql, jenkins, test automation, docker
+Experience: Fresher with academic project experience.
+Education: B.Tech in Computer Science",Suitable,False
+97,16,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, sql, selenium.
+Preferred skills: jenkins, docker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: api testing, python, Selenium
+Education: BSc in Computer Science",Unsuitable,False
+98,16,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, sql, selenium.
+Preferred skills: jenkins, docker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: jira, jenkins, Python, docker, selenium, sql, git, api testing, Pytest
+Experience: 8 years of professional experience.
+Education: MCA",Suitable,False
+99,16,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, sql, selenium.
+Preferred skills: jenkins, docker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: react, git, rest api, javascript, docker, node.js
+Experience: 3 years of professional experience.",Unsuitable,False
+100,16,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, sql, selenium.
+Preferred skills: jenkins, docker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: bash, linux, k8s, git, Docker, Ansible, grafana
+Education: MCA",Unsuitable,False
+101,16,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, sql, selenium.
+Preferred skills: jenkins, docker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: kubernetes, docker, terraform, aws, Jenkins
+Education: M.Tech in Computer Science",Unsuitable,False
+108,18,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, sql, rest api, node.js.
+Preferred skills: postgresql, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: sql, react, mongodb, rest api
+Experience: 1 years of professional experience.
+Education: M.Tech in Computer Science",Partially Suitable,False
+109,18,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, sql, rest api, node.js.
+Preferred skills: postgresql, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: react, Javascript, Restful Apis
+Experience: 1 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+110,18,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, sql, rest api, node.js.
+Preferred skills: postgresql, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: javascript, sql, restful apis, mongodb, React, Postgresql, node.js, Docker
+Experience: 4 years of professional experience.
+Education: Diploma in Computer Engineering",Suitable,False
+111,18,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, sql, rest api, node.js.
+Preferred skills: postgresql, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: excel, google analytics, Power Bi, tableau, python, Sql
+Experience: 5 years of professional experience.
+Education: MCA",Unsuitable,False
+112,18,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, sql, rest api, node.js.
+Preferred skills: postgresql, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: tableau, Statistics, pandas, power bi
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+113,18,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, sql, rest api, node.js.
+Preferred skills: postgresql, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: rest api, node.js, aws, docker, Git, Express
+Experience: 1 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+180,30,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: machine learning, python, tensorflow, mlops.
+Preferred skills: fastapi, airflow, mlflow.
+Minimum 2 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: mlops, fastapi, k8s, docker, Machine Learning, scikit-learn, python
+Experience: 2 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+181,30,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: machine learning, python, tensorflow, mlops.
+Preferred skills: fastapi, airflow, mlflow.
+Minimum 2 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Tf, Python, airflow, mlflow, mlops, scikit-learn
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+182,30,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: machine learning, python, tensorflow, mlops.
+Preferred skills: fastapi, airflow, mlflow.
+Minimum 2 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: typescript, React, redux, html, Git, Css, webpack
+Experience: 1 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+183,30,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: machine learning, python, tensorflow, mlops.
+Preferred skills: fastapi, airflow, mlflow.
+Minimum 2 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: linux, Jenkins, Git
+Experience: Fresher with academic project experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+184,30,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: machine learning, python, tensorflow, mlops.
+Preferred skills: fastapi, airflow, mlflow.
+Minimum 2 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: tf, scikit-learn, docker, Python
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+185,30,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: machine learning, python, tensorflow, mlops.
+Preferred skills: fastapi, airflow, mlflow.
+Minimum 2 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: machine learning, docker, mlops, kubernetes, pytorch
+Experience: 5 years of professional experience.
+Education: MCA",Partially Suitable,False
+270,45,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: jenkins, linux, terraform, kubernetes, docker.
+Preferred skills: prometheus, grafana.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: aws, linux, Terraform, docker, ansible
+Experience: 2 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+271,45,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: jenkins, linux, terraform, kubernetes, docker.
+Preferred skills: prometheus, grafana.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: docker, jenkins, kubernetes, terraform, bash, linux, aws, Python
+Education: B.E. in Information Science",Suitable,False
+272,45,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: jenkins, linux, terraform, kubernetes, docker.
+Preferred skills: prometheus, grafana.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: aws, terraform, Kubernetes, ansible, Prometheus, linux, docker
+Experience: 2 years of professional experience.",Partially Suitable,False
+273,45,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: jenkins, linux, terraform, kubernetes, docker.
+Preferred skills: prometheus, grafana.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: jenkins, terraform, grafana, aws, linux
+Experience: 1 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+274,45,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: jenkins, linux, terraform, kubernetes, docker.
+Preferred skills: prometheus, grafana.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: ansible, Aws, bash, Docker
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+275,45,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: jenkins, linux, terraform, kubernetes, docker.
+Preferred skills: prometheus, grafana.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Kubernetes, Jenkins, Docker, Git, Terraform, Aws
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+330,55,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, postgresql.
+Preferred skills: celery, aws, kubernetes.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: django, docker, git, rest api, Redis, Postgresql
+Experience: 3 years of professional experience.
+Education: MSc in Data Science",Partially Suitable,False
+331,55,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, postgresql.
+Preferred skills: celery, aws, kubernetes.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: kubernetes, Aws, bash, jenkins
+Experience: 4 years of professional experience.",Unsuitable,False
+332,55,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, postgresql.
+Preferred skills: celery, aws, kubernetes.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: rest api, Git, fastapi, Python, Sql, aws
+Experience: 5 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+333,55,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, postgresql.
+Preferred skills: celery, aws, kubernetes.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: git, kubernetes, redis, sql, fastapi
+Experience: 5 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+334,55,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, postgresql.
+Preferred skills: celery, aws, kubernetes.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: aws
+Experience: Fresher with academic project experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+335,55,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, postgresql.
+Preferred skills: celery, aws, kubernetes.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Kubernetes, Python, Fastapi, docker, git
+Experience: 1 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+336,56,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, machine learning, mlops, python.
+Preferred skills: kubernetes, airflow, aws.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: mlops, sklearn, Tensorflow, Docker, python, Pytorch, airflow, machine learning, mlflow, fastapi
+Experience: 3 years of professional experience.
+Education: M.Tech in Computer Science",Suitable,False
+337,56,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, machine learning, mlops, python.
+Preferred skills: kubernetes, airflow, aws.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: tailwind, figma, git, Html, Javascript
+Experience: 4 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+338,56,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, machine learning, mlops, python.
+Preferred skills: kubernetes, airflow, aws.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: pandas, sklearn, nlp, data visualization, machine learning, feature engineering, Statistics
+Experience: Fresher with academic project experience.
+Education: B.E. in Information Science",Unsuitable,False
+339,56,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, machine learning, mlops, python.
+Preferred skills: kubernetes, airflow, aws.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: postgresql, git, kubernetes, restful apis, aws, Django, python
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+340,56,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, machine learning, mlops, python.
+Preferred skills: kubernetes, airflow, aws.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: mongodb, react, node.js, js, sql, Git
+Experience: 3 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+341,56,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, machine learning, mlops, python.
+Preferred skills: kubernetes, airflow, aws.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Tensorflow, mlops, mlflow, python, airflow, k8s, ml, docker, Fastapi
+Experience: 6 years of professional experience.
+Education: PhD in Computer Science",Suitable,False
+360,60,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: postgresql, django, git, python, sql.
+Preferred skills: kubernetes, celery.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: postgresql, Django, kubernetes, restful apis, git
+Experience: 2 years of professional experience.
+Education: M.Tech in Computer Science",Partially Suitable,False
+361,60,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: postgresql, django, git, python, sql.
+Preferred skills: kubernetes, celery.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Kubernetes, django, celery, rest api
+Experience: Fresher with academic project experience.
+Education: MSc in Data Science",Unsuitable,False
+362,60,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: postgresql, django, git, python, sql.
+Preferred skills: kubernetes, celery.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: fastapi, rest api, redis, git, postgresql, Django, python
+Experience: 3 years of professional experience.
+Education: MCA",Partially Suitable,False
+363,60,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: postgresql, django, git, python, sql.
+Preferred skills: kubernetes, celery.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Pandas, Statistics, machine learning, scikit-learn, Sql
+Experience: 2 years of professional experience.",Unsuitable,False
+364,60,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: postgresql, django, git, python, sql.
+Preferred skills: kubernetes, celery.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: python, Django, docker, Aws, Sql, restful apis, git, postgres
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,True
+365,60,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: postgresql, django, git, python, sql.
+Preferred skills: kubernetes, celery.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Pandas, statistics, Tf, tableau, sql, python, sklearn, machine learning
+Experience: 6 years of professional experience.
+Education: PhD in Computer Science",Partially Suitable,False
+390,65,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: aws, jenkins, terraform.
+Preferred skills: grafana, ansible, python.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: excel, Power Bi, tableau, statistics, sql, r, data visualization
+Experience: 3 years of professional experience.
+Education: PhD in Computer Science",Unsuitable,False
+391,65,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: aws, jenkins, terraform.
+Preferred skills: grafana, ansible, python.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Tailwind, Git, javascript, redux, figma, css, react, typescript, Html, jest
+Education: B.E. in Information Science",Unsuitable,False
+392,65,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: aws, jenkins, terraform.
+Preferred skills: grafana, ansible, python.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Linux, ansible, terraform, prometheus, aws, kubernetes, jenkins, Bash, docker, Grafana
+Experience: 3 years of professional experience.
+Education: Diploma in Computer Engineering",Suitable,False
+393,65,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: aws, jenkins, terraform.
+Preferred skills: grafana, ansible, python.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Jenkins, terraform, linux, Aws, Ansible, docker, Kubernetes
+Experience: 5 years of professional experience.
+Education: MCA",Suitable,False
+394,65,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: aws, jenkins, terraform.
+Preferred skills: grafana, ansible, python.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: grafana, aws, terraform, linux
+Education: B.Tech in Computer Science",Partially Suitable,False
+395,65,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: aws, jenkins, terraform.
+Preferred skills: grafana, ansible, python.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Kubernetes, Terraform, grafana, Aws, git, ansible
+Experience: Fresher with academic project experience.
+Education: BSc in Computer Science",Suitable,True
+396,66,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: sql, rest api, git, python.
+Preferred skills: redis, docker.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: redis, rest api, python, fastapi, kubernetes, git, django
+Experience: 1 years of professional experience.
+Education: Diploma in Computer Engineering",Partially Suitable,False
+397,66,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: sql, rest api, git, python.
+Preferred skills: redis, docker.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: aws, python, rest api, redis, Git, Fastapi, celery, sql, django, postgresql
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+398,66,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: sql, rest api, git, python.
+Preferred skills: redis, docker.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: tensorflow, Docker, fastapi, scikit-learn, airflow, Python, Mlops
+Experience: 6 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+399,66,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: sql, rest api, git, python.
+Preferred skills: redis, docker.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Git, node.js, Typescript, javascript, Sql
+Experience: 3 years of professional experience.
+Education: MCA",Partially Suitable,False
+400,66,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: sql, rest api, git, python.
+Preferred skills: redis, docker.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Fastapi, Rest Api, Sql, postgresql, docker, python, django
+Experience: 8 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+401,66,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: sql, rest api, git, python.
+Preferred skills: redis, docker.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Sql, fastapi
+Experience: 1 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+402,67,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: power bi, excel, sql, python, statistics.
+Preferred skills: pandas, r, looker.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: tableau, sql, Python, excel, Power Bi, Data Visualization, etl, pandas, Google Analytics, statistics, looker
+Experience: 8 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+403,67,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: power bi, excel, sql, python, statistics.
+Preferred skills: pandas, r, looker.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: data visualization, etl, sql, statistics, pandas, python, r, excel
+Experience: 1 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+404,67,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: power bi, excel, sql, python, statistics.
+Preferred skills: pandas, r, looker.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: excel, Data Visualization, Python, sql, pandas, r, tableau, Statistics
+Experience: 5 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+405,67,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: power bi, excel, sql, python, statistics.
+Preferred skills: pandas, r, looker.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: looker, google analytics, Python, data visualization
+Experience: 4 years of professional experience.
+Education: PhD in Computer Science",Partially Suitable,True
+406,67,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: power bi, excel, sql, python, statistics.
+Preferred skills: pandas, r, looker.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: next.js, css, git, typescript, jest, javascript, react
+Experience: 4 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+407,67,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: power bi, excel, sql, python, statistics.
+Preferred skills: pandas, r, looker.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: sql, data visualization, statistics, excel, python, google analytics, powerbi, tableau
+Experience: 6 years of professional experience.
+Education: Diploma in Computer Engineering",Suitable,False
+408,68,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, tensorflow, machine learning.
+Preferred skills: pytorch, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: fastapi, tf, Docker, Airflow, machine learning, Python, Scikit-Learn, mlops
+Experience: 5 years of professional experience.
+Education: MCA",Suitable,False
+409,68,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, tensorflow, machine learning.
+Preferred skills: pytorch, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Python, mlflow, docker, Machine Learning, aws
+Education: B.Tech in Computer Science",Partially Suitable,False
+410,68,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, tensorflow, machine learning.
+Preferred skills: pytorch, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: mlflow, Docker, sklearn, Mlops, python, tf, machine learning
+Education: Diploma in Computer Engineering",Partially Suitable,False
+411,68,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, tensorflow, machine learning.
+Preferred skills: pytorch, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: pytorch, aws, Mlflow, sklearn, python, Docker, machine learning, Airflow, fastapi, tensorflow, mlops
+Experience: 8 years of professional experience.
+Education: BSc in Computer Science",Suitable,False
+412,68,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, tensorflow, machine learning.
+Preferred skills: pytorch, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: nlp, python, statistics, pandas, Machine Learning, Spark, Sql
+Experience: 6 years of professional experience.
+Education: PhD in Computer Science",Partially Suitable,False
+413,68,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, tensorflow, machine learning.
+Preferred skills: pytorch, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Tensorflow, docker, fastapi, mlflow, ml, Airflow, K8S
+Experience: 2 years of professional experience.
+Education: MSc in Data Science",Unsuitable,True
+414,69,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: scikit-learn, mlops, docker, python.
+Preferred skills: aws, kubernetes.
+Minimum 5 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: git, sql, selenium, Jira, pytest
+Experience: 2 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+415,69,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: scikit-learn, mlops, docker, python.
+Preferred skills: aws, kubernetes.
+Minimum 5 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Pytorch, Docker, Mlops, fastapi, python, K8S, tf, aws
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+416,69,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: scikit-learn, mlops, docker, python.
+Preferred skills: aws, kubernetes.
+Minimum 5 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: aws
+Experience: 3 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+417,69,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: scikit-learn, mlops, docker, python.
+Preferred skills: aws, kubernetes.
+Minimum 5 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: git, sql, python, k8s, django, Aws
+Experience: 5 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+418,69,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: scikit-learn, mlops, docker, python.
+Preferred skills: aws, kubernetes.
+Minimum 5 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Statistics, Sklearn, Sql, nlp, Python
+Experience: 1 years of professional experience.
+Education: MCA",Unsuitable,False
+419,69,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: scikit-learn, mlops, docker, python.
+Preferred skills: aws, kubernetes.
+Minimum 5 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Mlops, Scikit-Learn, pytorch, Python, Docker, Mlflow, fastapi, tensorflow
+Experience: 8 years of professional experience.
+Education: MCA",Suitable,False
+450,75,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, selenium, python.
+Preferred skills: docker, cypress.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: power bi, looker, google analytics, python, data visualization, sql, excel, statistics
+Experience: 3 years of professional experience.",Unsuitable,False
+451,75,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, selenium, python.
+Preferred skills: docker, cypress.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: postman, test automation, docker, api testing, Selenium
+Experience: 5 years of professional experience.
+Education: M.Tech in Computer Science",Partially Suitable,False
+452,75,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, selenium, python.
+Preferred skills: docker, cypress.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: jira, Api Testing, Git, sql, python, pytest
+Experience: 6 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+453,75,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, selenium, python.
+Preferred skills: docker, cypress.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: jira, Git, Postman, Selenium, sql, jenkins, pytest
+Experience: 5 years of professional experience.
+Education: MCA",Unsuitable,False
+454,75,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, selenium, python.
+Preferred skills: docker, cypress.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: django, postgresql, git, python, rest api, Celery, sql
+Experience: Fresher with academic project experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+455,75,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, selenium, python.
+Preferred skills: docker, cypress.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: cypress, git, pytest, test automation, Selenium, Python, Sql
+Experience: 3 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+456,76,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, scikit-learn, machine learning, mlops.
+Preferred skills: kubernetes, aws.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Aws, scikit-learn, pytorch, docker, tf, python, airflow, Mlflow
+Experience: 4 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+457,76,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, scikit-learn, machine learning, mlops.
+Preferred skills: kubernetes, aws.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: statistics, Data Visualization, scikit-learn, spark, Pandas, python, Ml
+Education: BSc in Computer Science",Partially Suitable,False
+458,76,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, scikit-learn, machine learning, mlops.
+Preferred skills: kubernetes, aws.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: machine learning, tensorflow, python, Aws, scikit-learn, docker, pytorch, mlops
+Experience: 6 years of professional experience.
+Education: MCA",Partially Suitable,True
+459,76,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, scikit-learn, machine learning, mlops.
+Preferred skills: kubernetes, aws.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: machine learning, Scikit-Learn, tensorflow, statistics, python, data visualization
+Experience: 5 years of professional experience.
+Education: MSc in Data Science",Partially Suitable,False
+460,76,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, scikit-learn, machine learning, mlops.
+Preferred skills: kubernetes, aws.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: fastapi, Mlflow, python, mlops, Airflow, pytorch
+Experience: 3 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+461,76,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: tensorflow, scikit-learn, machine learning, mlops.
+Preferred skills: kubernetes, aws.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: mlflow, k8s, aws, docker, tensorflow, airflow
+Experience: 5 years of professional experience.
+Education: MCA",Partially Suitable,True
+468,78,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: sql, selenium, test automation.
+Preferred skills: jenkins, api testing, postman.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Python, Tensorflow, ml, docker, mlflow, scikit-learn, Pytorch, mlops
+Experience: Fresher with academic project experience.
+Education: B.E. in Information Science",Unsuitable,False
+469,78,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: sql, selenium, test automation.
+Preferred skills: jenkins, api testing, postman.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: docker, mlflow, Tf, sklearn
+Experience: Fresher with academic project experience.
+Education: B.E. in Information Science",Unsuitable,False
+470,78,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: sql, selenium, test automation.
+Preferred skills: jenkins, api testing, postman.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Pandas, tableau, Excel, power bi, statistics, python, Data Visualization, r, sql
+Experience: 4 years of professional experience.
+Education: MCA",Unsuitable,False
+471,78,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: sql, selenium, test automation.
+Preferred skills: jenkins, api testing, postman.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: docker, selenium, Sql, test automation, Git, api testing, cypress, Python, Jenkins
+Experience: 6 years of professional experience.
+Education: MSc in Data Science",Suitable,False
+472,78,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: sql, selenium, test automation.
+Preferred skills: jenkins, api testing, postman.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: git, cypress, test automation, Jenkins, Pytest, Selenium
+Experience: 5 years of professional experience.
+Education: PhD in Computer Science",Partially Suitable,False
+473,78,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: sql, selenium, test automation.
+Preferred skills: jenkins, api testing, postman.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Typescript, next.js, javascript, Html, React, jest
+Experience: 2 years of professional experience.
+Education: MSc in Data Science",Unsuitable,False
+492,82,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, sql.
+Preferred skills: tableau, spark.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: statistics, powerbi, excel, r
+Experience: 4 years of professional experience.
+Education: MSc in Data Science",Unsuitable,False
+493,82,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, sql.
+Preferred skills: tableau, spark.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Python, Statistics, Data Visualization, excel
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+494,82,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, sql.
+Preferred skills: tableau, spark.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Mlops, docker, Tf, aws, machine learning, python, sklearn
+Experience: 1 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+495,82,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, sql.
+Preferred skills: tableau, spark.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: python, statistics, tableau, Excel, R, Power Bi, sql
+Experience: 4 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+496,82,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, sql.
+Preferred skills: tableau, spark.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: python, tableau, statistics, Nlp, tensorflow
+Education: Diploma in Computer Engineering",Unsuitable,False
+497,82,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, sql.
+Preferred skills: tableau, spark.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: sql, Statistics, Tf, pandas
+Experience: 5 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+504,84,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, selenium, jira, sql.
+Preferred skills: api testing, jenkins, pytest.
+Minimum 3 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: docker, git, jira, python, jenkins, test automation, Cypress
+Experience: 6 years of professional experience.
+Education: M.Tech in Computer Science",Partially Suitable,False
+505,84,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, selenium, jira, sql.
+Preferred skills: api testing, jenkins, pytest.
+Minimum 3 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: python, test automation, jira, pytest, jenkins, sql, selenium, Git
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+506,84,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, selenium, jira, sql.
+Preferred skills: api testing, jenkins, pytest.
+Minimum 3 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: cypress, Selenium, Test Automation, api testing, git
+Experience: 5 years of professional experience.
+Education: MCA",Partially Suitable,False
+507,84,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, selenium, jira, sql.
+Preferred skills: api testing, jenkins, pytest.
+Minimum 3 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: pytest, Git, cypress, python, jira, test automation, Sql, selenium
+Experience: 7 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,True
+508,84,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, selenium, jira, sql.
+Preferred skills: api testing, jenkins, pytest.
+Minimum 3 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: selenium, jira, Python, test automation, sql, Cypress
+Education: B.Tech in Computer Science",Partially Suitable,False
+509,84,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: test automation, git, selenium, jira, sql.
+Preferred skills: api testing, jenkins, pytest.
+Minimum 3 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Python, Statistics, looker, sql, Excel
+Experience: 1 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+558,93,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, react, sql.
+Preferred skills: mongodb, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: react, postgresql, node.js, Docker, Aws
+Experience: 1 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+559,93,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, react, sql.
+Preferred skills: mongodb, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: typescript, Aws, javascript, sql, Postgres, Node.Js, mongodb, rest api, docker, react
+Experience: 2 years of professional experience.
+Education: BSc in Computer Science",Suitable,False
+560,93,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, react, sql.
+Preferred skills: mongodb, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: node.js, Sql, mongodb, Git, express, rest api, postgresql, js, react, docker
+Experience: 5 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+561,93,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, react, sql.
+Preferred skills: mongodb, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: react, redux, html, Git, webpack, javascript, css
+Experience: 3 years of professional experience.
+Education: MCA",Partially Suitable,False
+562,93,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, react, sql.
+Preferred skills: mongodb, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: mongodb, typescript
+Experience: 3 years of professional experience.
+Education: MCA",Unsuitable,False
+563,93,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: javascript, react, sql.
+Preferred skills: mongodb, express.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: docker, Rest Api, aws, git, postgres, Js, express, react, Sql
+Experience: 2 years of professional experience.
+Education: BSc in Computer Science",Suitable,False
+570,95,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: docker, tensorflow, scikit-learn, mlops.
+Preferred skills: airflow, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: k8s, Scikit-Learn, airflow, Pytorch, docker, python, mlops, tensorflow, Ml
+Experience: 5 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+571,95,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: docker, tensorflow, scikit-learn, mlops.
+Preferred skills: airflow, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Airflow, docker, scikit-learn, aws, mlops
+Experience: 3 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+572,95,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: docker, tensorflow, scikit-learn, mlops.
+Preferred skills: airflow, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: powerbi, etl, pandas, Tableau, python, statistics
+Education: B.E. in Information Science",Unsuitable,False
+573,95,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: docker, tensorflow, scikit-learn, mlops.
+Preferred skills: airflow, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: ml, aws, mlops, airflow, pytorch, Python, tf, docker, Scikit-Learn
+Education: B.E. in Information Science",Suitable,False
+574,95,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: docker, tensorflow, scikit-learn, mlops.
+Preferred skills: airflow, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: terraform, kubernetes, ansible, grafana, linux
+Experience: 3 years of professional experience.
+Education: MSc in Data Science",Unsuitable,False
+575,95,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: docker, tensorflow, scikit-learn, mlops.
+Preferred skills: airflow, kubernetes, mlflow.
+Minimum 5 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Mlflow, scikit-learn, mlops, docker, machine learning, fastapi, Aws, python, airflow, pytorch, tensorflow
+Experience: 6 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+624,104,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, sql, excel, python.
+Preferred skills: r, looker, pandas.
+Freshers are welcome to apply.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Tableau, etl, sql, statistics
+Experience: 2 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+625,104,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, sql, excel, python.
+Preferred skills: r, looker, pandas.
+Freshers are welcome to apply.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Git, test automation, api testing, jenkins, python, jira, selenium, sql, cypress
+Experience: Fresher with academic project experience.",Partially Suitable,False
+626,104,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, sql, excel, python.
+Preferred skills: r, looker, pandas.
+Freshers are welcome to apply.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: git, django, Postgresql, Rest Api, sql, Docker
+Education: PhD in Computer Science",Unsuitable,False
+627,104,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, sql, excel, python.
+Preferred skills: r, looker, pandas.
+Freshers are welcome to apply.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: statistics, sql, pandas, Tableau
+Experience: 4 years of professional experience.
+Education: MSc in Data Science",Partially Suitable,False
+628,104,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, sql, excel, python.
+Preferred skills: r, looker, pandas.
+Freshers are welcome to apply.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: postgresql, React, node.js, Javascript, sql
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+629,104,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, sql, excel, python.
+Preferred skills: r, looker, pandas.
+Freshers are welcome to apply.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: excel, tableau
+Experience: 4 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+690,115,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, node.js, javascript, react, sql.
+Preferred skills: docker, mongodb, postgresql.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: git, rest api, Sql, React, Js, aws, postgresql, Docker
+Experience: 3 years of professional experience.
+Education: M.Tech in Computer Science",Suitable,False
+691,115,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, node.js, javascript, react, sql.
+Preferred skills: docker, mongodb, postgresql.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: machine learning, Mlops, mlflow, docker
+Experience: 1 years of professional experience.",Unsuitable,False
+692,115,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, node.js, javascript, react, sql.
+Preferred skills: docker, mongodb, postgresql.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: redis, postgres, django, sql, rest api, Fastapi, python
+Experience: 6 years of professional experience.
+Education: M.Tech in Computer Science",Partially Suitable,False
+693,115,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, node.js, javascript, react, sql.
+Preferred skills: docker, mongodb, postgresql.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: node.js, Sql, react, Express, git, postgres
+Experience: 3 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+694,115,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, node.js, javascript, react, sql.
+Preferred skills: docker, mongodb, postgresql.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: git, Postgresql, typescript, javascript, rest api, Node.Js, Sql
+Experience: 3 years of professional experience.
+Education: BSc in Computer Science",Suitable,False
+695,115,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, node.js, javascript, react, sql.
+Preferred skills: docker, mongodb, postgresql.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Git, typescript, node.js, react, Postgresql, javascript, Mongodb, sql, rest api
+Experience: 2 years of professional experience.
+Education: MSc in Data Science",Suitable,False
+744,124,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, javascript, rest api.
+Preferred skills: typescript, express.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: machine learning, Mlops, airflow, scikit-learn, Tensorflow, python, docker, pytorch
+Experience: 3 years of professional experience.
+Education: MSc in Data Science",Unsuitable,False
+745,124,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, javascript, rest api.
+Preferred skills: typescript, express.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: tailwind, Redux, javascript
+Experience: 5 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+746,124,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, javascript, rest api.
+Preferred skills: typescript, express.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: express, rest api
+Experience: 1 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+747,124,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, javascript, rest api.
+Preferred skills: typescript, express.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Git, K8S, django, sql, python, Restful Apis, Docker, Postgresql
+Experience: 3 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+748,124,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, javascript, rest api.
+Preferred skills: typescript, express.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: aws, rest api, Git, Celery, python, django, postgres
+Experience: 3 years of professional experience.",Unsuitable,False
+749,124,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: sql, javascript, rest api.
+Preferred skills: typescript, express.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: React, javascript, Node.Js, git, Rest Api
+Experience: 3 years of professional experience.
+Education: MCA",Partially Suitable,False
+750,125,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, sql, excel, python, power bi.
+Preferred skills: r, pandas, google analytics.
+Minimum 2 years of experience required.
+Education: Diploma or higher in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Sklearn, pytorch, airflow, Aws, Machine Learning, python
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+751,125,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, sql, excel, python, power bi.
+Preferred skills: r, pandas, google analytics.
+Minimum 2 years of experience required.
+Education: Diploma or higher in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: power bi, tableau, python, Excel, sql, data visualization, statistics, etl
+Experience: 3 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+752,125,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, sql, excel, python, power bi.
+Preferred skills: r, pandas, google analytics.
+Minimum 2 years of experience required.
+Education: Diploma or higher in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Statistics, tableau, r, excel, power bi, etl
+Experience: 2 years of professional experience.
+Education: MCA",Partially Suitable,False
+753,125,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, sql, excel, python, power bi.
+Preferred skills: r, pandas, google analytics.
+Minimum 2 years of experience required.
+Education: Diploma or higher in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: power bi, excel, python, tableau, r, Sql, Statistics
+Experience: 4 years of professional experience.
+Education: MCA",Suitable,False
+754,125,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, sql, excel, python, power bi.
+Preferred skills: r, pandas, google analytics.
+Minimum 2 years of experience required.
+Education: Diploma or higher in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: statistics, Pandas, python, Data Visualization
+Experience: 2 years of professional experience.
+Education: MCA",Suitable,True
+755,125,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, sql, excel, python, power bi.
+Preferred skills: r, pandas, google analytics.
+Minimum 2 years of experience required.
+Education: Diploma or higher in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: excel, statistics, power bi
+Experience: 3 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+768,128,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, sql, python, statistics, pandas.
+Preferred skills: feature engineering, nlp.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: postgresql, Javascript, Rest Api, react, mongodb, Node.Js, sql, aws
+Experience: 4 years of professional experience.",Unsuitable,False
+769,128,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, sql, python, statistics, pandas.
+Preferred skills: feature engineering, nlp.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Python, statistics, tensorflow, nlp, ml
+Experience: Fresher with academic project experience.
+Education: PhD in Computer Science",Partially Suitable,False
+770,128,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, sql, python, statistics, pandas.
+Preferred skills: feature engineering, nlp.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Python, sql, statistics, feature engineering, Sklearn
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+771,128,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, sql, python, statistics, pandas.
+Preferred skills: feature engineering, nlp.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: python
+Experience: 5 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+772,128,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, sql, python, statistics, pandas.
+Preferred skills: feature engineering, nlp.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: nlp, Tableau, Ml, sql, tensorflow
+Experience: 4 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+773,128,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, sql, python, statistics, pandas.
+Preferred skills: feature engineering, nlp.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: tableau, Python, sql, spark, statistics
+Education: B.E. in Information Science",Partially Suitable,False
+792,132,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, python, tableau.
+Preferred skills: looker, etl, google analytics.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: jest, css, next.js, Html, git
+Experience: 4 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+793,132,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, python, tableau.
+Preferred skills: looker, etl, google analytics.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: sql, statistics, tableau, power bi, Python, excel, Looker, Etl, R, google analytics
+Experience: 4 years of professional experience.
+Education: MSc in Data Science",Suitable,False
+794,132,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, python, tableau.
+Preferred skills: looker, etl, google analytics.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: power bi, data visualization, Python, google analytics, sql, tableau
+Education: Diploma in Computer Engineering",Partially Suitable,False
+795,132,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, python, tableau.
+Preferred skills: looker, etl, google analytics.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: tableau, r, google analytics, data visualization, excel, Python
+Experience: 3 years of professional experience.
+Education: Diploma in Computer Engineering",Partially Suitable,False
+796,132,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, python, tableau.
+Preferred skills: looker, etl, google analytics.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: google analytics, r, Power Bi, statistics, excel, sql, tableau, python
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+797,132,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: statistics, python, tableau.
+Preferred skills: looker, etl, google analytics.
+Minimum 1 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Python, tableau, Google Analytics, statistics, Excel
+Experience: Fresher with academic project experience.",Partially Suitable,False
+810,135,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, javascript, react.
+Preferred skills: postgresql, typescript.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Feature Engineering, machine learning, tableau, scikit-learn, sql, data visualization
+Experience: 1 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+811,135,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, javascript, react.
+Preferred skills: postgresql, typescript.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: react, mongodb, node.js, express, Js, sql
+Experience: 4 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+812,135,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, javascript, react.
+Preferred skills: postgresql, typescript.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: git, Sql, javascript
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+813,135,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, javascript, react.
+Preferred skills: postgresql, typescript.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: javascript, Sql, node.js, restful apis, git, typescript
+Experience: 4 years of professional experience.
+Education: Diploma in Computer Engineering",Partially Suitable,False
+814,135,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, javascript, react.
+Preferred skills: postgresql, typescript.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Aws, node.js, rest api, Express
+Experience: Fresher with academic project experience.
+Education: Diploma in Computer Engineering",Partially Suitable,True
+815,135,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: rest api, javascript, react.
+Preferred skills: postgresql, typescript.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: sql, Git, rest api, aws, Node.Js, Postgresql, React, typescript, Express
+Experience: 8 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+822,137,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: terraform, kubernetes, jenkins, linux.
+Preferred skills: python, ansible, git.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: tf, pytorch
+Experience: Fresher with academic project experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+823,137,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: terraform, kubernetes, jenkins, linux.
+Preferred skills: python, ansible, git.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: sql, node.js, docker, aws, Git, react, Rest Api, Postgresql
+Experience: 4 years of professional experience.
+Education: MCA",Unsuitable,False
+824,137,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: terraform, kubernetes, jenkins, linux.
+Preferred skills: python, ansible, git.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: prometheus, Kubernetes, Docker
+Experience: 4 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+825,137,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: terraform, kubernetes, jenkins, linux.
+Preferred skills: python, ansible, git.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: ansible, grafana, docker, jenkins, Aws, terraform, kubernetes, Prometheus
+Experience: 4 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+826,137,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: terraform, kubernetes, jenkins, linux.
+Preferred skills: python, ansible, git.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: ansible, linux, Kubernetes, terraform, docker, Aws, jenkins, bash
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+827,137,DevOps Engineer,"Job Title: DevOps Engineer
+We are hiring a DevOps Engineer to join our growing team.
+Required skills: terraform, kubernetes, jenkins, linux.
+Preferred skills: python, ansible, git.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Python, selenium, sql, jira
+Experience: 1 years of professional experience.
+Education: PhD in Computer Science",Unsuitable,False
+888,148,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, rest api, git.
+Preferred skills: celery, fastapi, aws.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: sql, Celery, python, git, kubernetes, docker, aws, fastapi, Rest Api, django, postgresql
+Experience: 3 years of professional experience.
+Education: BSc in Computer Science",Suitable,False
+889,148,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, rest api, git.
+Preferred skills: celery, fastapi, aws.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Rest Api, Postgresql, aws, redis, django, python, Git
+Experience: 2 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+890,148,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, rest api, git.
+Preferred skills: celery, fastapi, aws.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: statistics, power bi, sql, Excel, tableau, pandas
+Experience: 1 years of professional experience.",Unsuitable,False
+891,148,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, rest api, git.
+Preferred skills: celery, fastapi, aws.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Redis, restful apis, aws, sql, postgresql, python, Django, git
+Education: M.Tech in Computer Science",Suitable,False
+892,148,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, rest api, git.
+Preferred skills: celery, fastapi, aws.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: git, python, docker, Rest Api, Postgresql, aws
+Experience: 6 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+893,148,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: python, django, rest api, git.
+Preferred skills: celery, fastapi, aws.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: sklearn, Python, machine learning, pandas, nlp, tableau, Statistics
+Experience: 4 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+900,150,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: node.js, sql, rest api, javascript.
+Preferred skills: docker, postgresql, mongodb.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: git, rest api
+Experience: 2 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+901,150,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: node.js, sql, rest api, javascript.
+Preferred skills: docker, postgresql, mongodb.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: terraform, kubernetes, jenkins, grafana, Aws, ansible, python
+Experience: 6 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+902,150,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: node.js, sql, rest api, javascript.
+Preferred skills: docker, postgresql, mongodb.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: javascript, react, git, sql, typescript, express, node.js
+Experience: 5 years of professional experience.
+Education: PhD in Computer Science",Unsuitable,True
+903,150,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: node.js, sql, rest api, javascript.
+Preferred skills: docker, postgresql, mongodb.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Sql, express, Rest Api, Mongodb, React, aws, docker, javascript, node.js, postgresql, git
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+904,150,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: node.js, sql, rest api, javascript.
+Preferred skills: docker, postgresql, mongodb.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Kubernetes, Linux, docker
+Experience: 5 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+905,150,Full Stack Developer,"Job Title: Full Stack Developer
+We are hiring a Full Stack Developer to join our growing team.
+Required skills: node.js, sql, rest api, javascript.
+Preferred skills: docker, postgresql, mongodb.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Mongodb, git, Javascript, sql, node.js, react, rest api
+Experience: 4 years of professional experience.
+Education: Diploma in Computer Engineering",Suitable,False
+912,152,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, scikit-learn.
+Preferred skills: spark, tensorflow.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: javascript, rest api, react, postgresql
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+913,152,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, scikit-learn.
+Preferred skills: spark, tensorflow.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: kubernetes, Postgresql, restful apis, git, python
+Education: B.E. in Information Science",Unsuitable,False
+914,152,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, scikit-learn.
+Preferred skills: spark, tensorflow.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: python
+Experience: 2 years of professional experience.
+Education: MSc in Data Science",Unsuitable,False
+915,152,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, scikit-learn.
+Preferred skills: spark, tensorflow.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: statistics, Spark, python, Pandas, Scikit-Learn, feature engineering, tensorflow
+Experience: 4 years of professional experience.
+Education: Diploma in Computer Engineering",Partially Suitable,False
+916,152,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, scikit-learn.
+Preferred skills: spark, tensorflow.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: pandas, python, data visualization, spark, sql, scikit-learn, Nlp
+Education: M.Tech in Computer Science",Partially Suitable,False
+917,152,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, pandas, scikit-learn.
+Preferred skills: spark, tensorflow.
+Minimum 2 years of experience required.
+Education: Master's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Python, Sql, data visualization, machine learning, scikit-learn, statistics, tableau, spark, Tensorflow
+Experience: 4 years of professional experience.
+Education: MCA",Partially Suitable,False
+948,158,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, mlops, docker.
+Preferred skills: pytorch, airflow, mlflow.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Docker, scikit-learn, Python, machine learning, fastapi, airflow
+Education: B.Tech in Computer Science",Partially Suitable,False
+949,158,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, mlops, docker.
+Preferred skills: pytorch, airflow, mlflow.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: ml, Scikit-Learn, Mlops, aws, python, pytorch
+Education: MSc in Data Science",Partially Suitable,False
+950,158,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, mlops, docker.
+Preferred skills: pytorch, airflow, mlflow.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: scikit-learn, Mlops, Docker, Machine Learning, fastapi, tf
+Experience: 4 years of professional experience.",Unsuitable,True
+951,158,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, mlops, docker.
+Preferred skills: pytorch, airflow, mlflow.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Docker, mlflow, Python, pytorch, tf
+Experience: 1 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+952,158,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, mlops, docker.
+Preferred skills: pytorch, airflow, mlflow.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: scikit-learn, tensorflow, pytorch, aws, python, docker, mlops, k8s
+Experience: 2 years of professional experience.
+Education: MSc in Data Science",Suitable,False
+953,158,ML Engineer,"Job Title: ML Engineer
+We are hiring a ML Engineer to join our growing team.
+Required skills: python, scikit-learn, mlops, docker.
+Preferred skills: pytorch, airflow, mlflow.
+Minimum 1 years of experience required.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: sklearn, Aws, kubernetes, python, mlops, Tensorflow, airflow, docker, fastapi
+Experience: 3 years of professional experience.
+Education: M.Tech in Computer Science",Suitable,False
+984,164,Frontend Developer,"Job Title: Frontend Developer
+We are hiring a Frontend Developer to join our growing team.
+Required skills: typescript, react, html, css, git.
+Preferred skills: webpack, tailwind, redux.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Typescript, figma, redux, javascript, tailwind, webpack, css, react
+Experience: Fresher with academic project experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+985,164,Frontend Developer,"Job Title: Frontend Developer
+We are hiring a Frontend Developer to join our growing team.
+Required skills: typescript, react, html, css, git.
+Preferred skills: webpack, tailwind, redux.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: next.js, webpack, javascript, react, Html, tailwind
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+986,164,Frontend Developer,"Job Title: Frontend Developer
+We are hiring a Frontend Developer to join our growing team.
+Required skills: typescript, react, html, css, git.
+Preferred skills: webpack, tailwind, redux.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: Typescript, git, Css, html, figma
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+987,164,Frontend Developer,"Job Title: Frontend Developer
+We are hiring a Frontend Developer to join our growing team.
+Required skills: typescript, react, html, css, git.
+Preferred skills: webpack, tailwind, redux.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: typescript, Tailwind, git, javascript, next.js, html, react, redux, Figma, jest, css
+Experience: 7 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+988,164,Frontend Developer,"Job Title: Frontend Developer
+We are hiring a Frontend Developer to join our growing team.
+Required skills: typescript, react, html, css, git.
+Preferred skills: webpack, tailwind, redux.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: git, next.js, typescript, redux, css, figma, Js, Webpack, react
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+989,164,Frontend Developer,"Job Title: Frontend Developer
+We are hiring a Frontend Developer to join our growing team.
+Required skills: typescript, react, html, css, git.
+Preferred skills: webpack, tailwind, redux.
+Minimum 5 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: etl, Excel, python, sql, power bi
+Experience: 2 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+990,165,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, postgresql, django, rest api.
+Preferred skills: kubernetes, fastapi, redis.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: sql, restful apis, django, python
+Experience: 5 years of professional experience.
+Education: Diploma in Computer Engineering",Partially Suitable,False
+991,165,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, postgresql, django, rest api.
+Preferred skills: kubernetes, fastapi, redis.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: kubernetes, git, postgres, redis
+Experience: 2 years of professional experience.",Partially Suitable,False
+992,165,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, postgresql, django, rest api.
+Preferred skills: kubernetes, fastapi, redis.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Docker, Python, celery, postgresql, Sql, rest api, django, Redis, kubernetes, Git
+Experience: 7 years of professional experience.
+Education: Diploma in Computer Engineering",Suitable,False
+993,165,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, postgresql, django, rest api.
+Preferred skills: kubernetes, fastapi, redis.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Redis, django, sql, git
+Experience: 4 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+994,165,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, postgresql, django, rest api.
+Preferred skills: kubernetes, fastapi, redis.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: django, Restful Apis, postgresql, git, kubernetes, aws, python, sql, docker
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+995,165,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, postgresql, django, rest api.
+Preferred skills: kubernetes, fastapi, redis.
+Minimum 3 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: django, aws, restful apis, python, kubernetes, postgres
+Experience: 2 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+1020,170,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, statistics, pandas.
+Preferred skills: tensorflow, data visualization.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: feature engineering, python, pandas
+Experience: 3 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+1021,170,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, statistics, pandas.
+Preferred skills: tensorflow, data visualization.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: sql, Statistics, Sklearn, data visualization, python, Machine Learning, tableau, pandas
+Experience: 6 years of professional experience.
+Education: B.E. in Information Science",Suitable,False
+1022,170,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, statistics, pandas.
+Preferred skills: tensorflow, data visualization.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: statistics, Scikit-Learn, Python, machine learning, sql, nlp, spark, Pandas, Tensorflow
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science",Suitable,False
+1023,170,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, statistics, pandas.
+Preferred skills: tensorflow, data visualization.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: sql, Statistics, scikit-learn, machine learning, Data Visualization, spark
+Experience: Fresher with academic project experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+1024,170,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, statistics, pandas.
+Preferred skills: tensorflow, data visualization.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: machine learning, nlp, scikit-learn, Python, statistics, Tableau, Sql
+Experience: 2 years of professional experience.
+Education: M.Tech in Computer Science",Partially Suitable,False
+1025,170,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: machine learning, statistics, pandas.
+Preferred skills: tensorflow, data visualization.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: pandas, sql, Machine Learning, python, feature engineering
+Experience: Fresher with academic project experience.
+Education: MCA",Suitable,True
+1044,174,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: python, statistics, sql, pandas, scikit-learn.
+Preferred skills: tableau, tensorflow, nlp.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: git, React, node.js
+Experience: Fresher with academic project experience.
+Education: B.E. in Information Science",Unsuitable,False
+1045,174,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: python, statistics, sql, pandas, scikit-learn.
+Preferred skills: tableau, tensorflow, nlp.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: jira, Test Automation, Sql, Selenium, python, api testing
+Experience: 6 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+1046,174,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: python, statistics, sql, pandas, scikit-learn.
+Preferred skills: tableau, tensorflow, nlp.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: nlp, Feature Engineering, statistics, scikit-learn, Python, pandas
+Experience: 2 years of professional experience.
+Education: M.Tech in Computer Science",Suitable,False
+1047,174,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: python, statistics, sql, pandas, scikit-learn.
+Preferred skills: tableau, tensorflow, nlp.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: sklearn, nlp, tensorflow, sql, statistics
+Experience: 8 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,False
+1048,174,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: python, statistics, sql, pandas, scikit-learn.
+Preferred skills: tableau, tensorflow, nlp.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: Data Visualization, Sql, pandas
+Experience: 5 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+1049,174,Data Scientist,"Job Title: Data Scientist
+We are hiring a Data Scientist to join our growing team.
+Required skills: python, statistics, sql, pandas, scikit-learn.
+Preferred skills: tableau, tensorflow, nlp.
+Freshers are welcome to apply.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: redux, react, html, Css, Next.Js
+Experience: 3 years of professional experience.
+Education: B.E. in Information Science",Unsuitable,False
+1062,177,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, python, postgresql, django.
+Preferred skills: docker, fastapi, celery.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: fastapi, k8s, python, rest api, sql
+Experience: 4 years of professional experience.
+Education: MSc in Data Science",Partially Suitable,False
+1063,177,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, python, postgresql, django.
+Preferred skills: docker, fastapi, celery.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Git, Django, python, postgres, redis, Rest Api, sql, celery
+Experience: 4 years of professional experience.
+Education: Diploma in Computer Engineering",Suitable,False
+1064,177,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, python, postgresql, django.
+Preferred skills: docker, fastapi, celery.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: etl, excel, Pandas, statistics, Data Visualization
+Experience: 3 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+1065,177,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, python, postgresql, django.
+Preferred skills: docker, fastapi, celery.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: postgres, Redis, sql, Python, docker, restful apis, django, celery, fastapi
+Experience: 6 years of professional experience.
+Education: BSc in Computer Science",Suitable,False
+1066,177,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, python, postgresql, django.
+Preferred skills: docker, fastapi, celery.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: python, Restful Apis, Sql, aws, postgresql
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+1067,177,Backend Developer,"Job Title: Backend Developer
+We are hiring a Backend Developer to join our growing team.
+Required skills: git, sql, python, postgresql, django.
+Preferred skills: docker, fastapi, celery.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: sql, sklearn, Tableau, Nlp, pandas
+Education: B.Tech in Computer Science",Unsuitable,False
+1092,182,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: python, selenium, jira, git, test automation.
+Preferred skills: cypress, postman, docker.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: sql, docker, python, api testing, pytest, selenium, Cypress, Jira
+Experience: Fresher with academic project experience.
+Education: B.Tech in Computer Science",Partially Suitable,False
+1093,182,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: python, selenium, jira, git, test automation.
+Preferred skills: cypress, postman, docker.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: looker, statistics, Tableau, python, r, Excel, etl
+Experience: 6 years of professional experience.
+Education: M.Tech in Computer Science",Unsuitable,False
+1094,182,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: python, selenium, jira, git, test automation.
+Preferred skills: cypress, postman, docker.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Passionate about building reliable software.
+Skills: git, sql, Django, postgresql, Python
+Experience: 2 years of professional experience.
+Education: MSc in Data Science",Suitable,True
+1095,182,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: python, selenium, jira, git, test automation.
+Preferred skills: cypress, postman, docker.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: data visualization, tableau, python, pandas, Excel
+Experience: 6 years of professional experience.
+Education: MCA",Unsuitable,False
+1096,182,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: python, selenium, jira, git, test automation.
+Preferred skills: cypress, postman, docker.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Postman, api testing, selenium, python, git, Jira, Jenkins, test automation
+Experience: 8 years of professional experience.
+Education: B.E. in Information Science",Partially Suitable,True
+1097,182,QA Engineer,"Job Title: QA Engineer
+We are hiring a QA Engineer to join our growing team.
+Required skills: python, selenium, jira, git, test automation.
+Preferred skills: cypress, postman, docker.
+Minimum 2 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: Sql, pytest, jenkins, jira
+Experience: 4 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False
+1116,186,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, excel, sql, power bi, statistics.
+Preferred skills: etl, looker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: Sql, tableau
+Experience: 4 years of professional experience.
+Education: MSc in Data Science",Partially Suitable,False
+1117,186,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, excel, sql, power bi, statistics.
+Preferred skills: etl, looker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: etl, tableau, excel, Statistics
+Experience: Fresher with academic project experience.
+Education: B.E. in Information Science",Partially Suitable,False
+1118,186,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, excel, sql, power bi, statistics.
+Preferred skills: etl, looker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Detail-oriented and comfortable working in agile teams.
+Skills: bash, Terraform, k8s, linux, git, aws
+Experience: Fresher with academic project experience.
+Education: B.Tech in Computer Science",Unsuitable,False
+1119,186,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, excel, sql, power bi, statistics.
+Preferred skills: etl, looker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Quick learner with strong teamwork and communication skills.
+Skills: Aws, Python, Sql, redis, Postgresql
+Experience: Fresher with academic project experience.
+Education: B.E. in Information Science",Unsuitable,False
+1120,186,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, excel, sql, power bi, statistics.
+Preferred skills: etl, looker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Enjoys learning new tools and technologies.
+Skills: tableau, sql, excel
+Experience: 5 years of professional experience.
+Education: BSc in Computer Science",Partially Suitable,False
+1121,186,Data Analyst,"Job Title: Data Analyst
+We are hiring a Data Analyst to join our growing team.
+Required skills: tableau, excel, sql, power bi, statistics.
+Preferred skills: etl, looker.
+Minimum 1 years of experience required.
+Education: Bachelor's degree in a relevant field.
+Responsibilities: design, build and maintain production systems with the team.","Summary: Motivated engineer who enjoys solving practical problems.
+Skills: tensorflow, Airflow, fastapi, mlops, Python, machine learning, scikit-learn
+Experience: 6 years of professional experience.
+Education: BSc in Computer Science",Unsuitable,False

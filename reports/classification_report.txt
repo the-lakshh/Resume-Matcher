@@ -1,0 +1,9 @@
+                    precision    recall  f1-score   support
+
+        Unsuitable      0.948     0.968     0.958        94
+Partially Suitable      0.911     0.847     0.878        85
+          Suitable      0.877     0.934     0.905        61
+
+          accuracy                          0.917       240
+         macro avg      0.912     0.917     0.914       240
+      weighted avg      0.917     0.917     0.916       240
